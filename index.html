@@ -155,51 +155,6 @@
     box-shadow:0 6px 16px rgba(15,118,110,.30);
   }
 
-  /* ---------- CUSTOM REVIEW ---------- */
-  .custom-card{
-    padding:18px 16px;
-    margin-top:6px;
-  }
-
-  .custom-card h2{
-    font-size:16.5px;
-    margin:0 0 6px;
-    font-weight:800;
-    color:var(--ink);
-  }
-
-  .custom-card .sub{
-    margin:0 0 14px;
-    font-size:13.8px;
-    color:var(--muted);
-    line-height:1.6;
-  }
-
-  textarea{
-    width:100%;
-    min-height:132px;
-    padding:14px;
-    border-radius:14px;
-    border:1.5px solid #d9e7df;
-    background:#fbfdfc;
-    font-family:inherit;
-    font-size:15.5px;
-    line-height:1.7;
-    color:var(--ink);
-    resize:vertical;
-    margin-bottom:14px;
-    transition:border-color .18s ease, box-shadow .18s ease, background .18s ease;
-  }
-
-  textarea::placeholder{ color:#9aa9b5; }
-
-  textarea:focus{
-    outline:none;
-    border-color:var(--green);
-    background:#fff;
-    box-shadow:0 0 0 4px rgba(22,163,74,.13);
-  }
-
   /* ---------- DIRECT LINK ---------- */
   .link-card{
     margin-top:6px;
@@ -353,17 +308,7 @@
     <button type="button" class="btn copy-btn">Copy</button>
   </article>
 
-  <!-- ================= CUSTOM REVIEW ================= -->
-  <p class="section-title">किंवा तुमचा स्वतःचा रिव्ह्यू लिहा</p>
-
-  <section class="card custom-card">
-    <h2>तुमचा अनुभव लिहा ✍️</h2>
-    <p class="sub">खाली तुमचा रिव्ह्यू लिहा (किंवा वरचा रिव्ह्यू निवडा) आणि <strong>Submit</strong> वर टॅप करा — रिव्ह्यू कॉपी होईल आणि Google Maps उघडेल.</p>
-    <textarea id="customReview" placeholder="उदा. RELISH मध्ये जॉईन झाल्यापासून माझ्या आरोग्यात खूप सुधारणा झाली आहे..."></textarea>
-    <button type="button" id="submitBtn" class="btn">Submit</button>
-  </section>
-
-  <!-- ================= DIRECT LINK ================= -->
+  <!-- ================= DIRECT LINK (GOOGLE MAPS SECTION) ================= -->
   <section class="card link-card">
     <h2>Google वर रिव्ह्यू पोस्ट करा</h2>
     <ol class="steps">
@@ -392,11 +337,8 @@
 (function () {
   'use strict';
 
-  var REVIEW_URL = 'https://g.page/r/CZbgEb3CCOC3EBE/review';
-
   var toastEl = document.getElementById('toast');
   var toastTimer = null;
-  var selectedReview = '';
 
   /* ---------- Toast ---------- */
   function showToast(message) {
@@ -460,8 +402,6 @@
       var text = textEl ? textEl.textContent.trim() : '';
       if (!text) return;
 
-      selectedReview = text;
-
       copyText(text).then(function (ok) {
         if (ok) {
           btn.classList.add('copied');
@@ -479,29 +419,6 @@
         }
       });
     });
-  });
-
-  /* ---------- Submit ---------- */
-  var textarea = document.getElementById('customReview');
-  var submitBtn = document.getElementById('submitBtn');
-
-  submitBtn.addEventListener('click', function () {
-    var typed = textarea.value.trim();
-    var text = typed || selectedReview;
-
-    if (!text) {
-      showToast('कृपया आधी रिव्ह्यू निवडा किंवा तुमचा रिव्ह्यू लिहा');
-      textarea.focus();
-      return;
-    }
-
-    copyText(text).then(function (ok) {
-      showToast(ok
-        ? 'Copied ✓ — आता Paste आणि Post करा'
-        : 'कॉपी होऊ शकले नाही. कृपया मॅन्युअली कॉपी करा.');
-    });
-
-    window.open(REVIEW_URL, '_blank', 'noopener');
   });
 
 })();
