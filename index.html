@@ -8,166 +8,110 @@
   * { box-sizing: border-box; }
   body {
     font-family: 'Segoe UI', Arial, sans-serif;
-    background: #f2f5f9;
+    background: linear-gradient(180deg, #fef9c3 0%, #fde68a 100%);
     margin: 0;
     padding: 20px 14px;
-    color: #1f2937;
+    color: #292524;
   }
   .container {
     max-width: 600px;
     margin: 0 auto;
-    background: #ffffff;
-    border-radius: 16px;
+    background: #fffbeb;
+    border-radius: 18px;
     padding: 24px 20px;
-    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 10px 30px rgba(146, 64, 14, 0.14);
+    border: 1.5px solid #fcd34d;
   }
   .header {
     text-align: center;
-    border-bottom: 1px solid #e5e7eb;
-    padding-bottom: 16px;
-    margin-bottom: 20px;
+    background: linear-gradient(135deg, #facc15 0%, #f59e0b 100%);
+    color: #1c1917;
+    border-radius: 14px;
+    padding: 20px 16px;
+    margin-bottom: 22px;
+    border: 1.5px solid #d97706;
+    box-shadow: 0 4px 14px rgba(245, 158, 11, 0.25);
   }
   .header h1 {
     margin: 0 0 8px 0;
-    font-size: 21px;
-    color: #0f766e;
+    font-size: 20px;
+    color: #1c1917;
+    font-weight: 800;
   }
   .header p {
     margin: 0;
     font-size: 14px;
     line-height: 1.6;
-    color: #374151;
-  }
-  .editor-section {
-    background: #f0fdf4;
-    border: 1.5px solid #86efac;
-    border-radius: 12px;
-    padding: 16px;
-    margin-bottom: 22px;
-  }
-  .editor-label {
-    display: block;
-    font-size: 14px;
-    font-weight: 700;
-    color: #166534;
-    margin-bottom: 8px;
-  }
-  .review-textarea {
-    width: 100%;
-    min-height: 105px;
-    padding: 12px;
-    border: 1px solid #cbd5e1;
-    border-radius: 9px;
-    font-family: inherit;
-    font-size: 14.5px;
-    line-height: 1.6;
-    color: #111827;
-    resize: vertical;
-    background: #ffffff;
-  }
-  .review-textarea:focus {
-    outline: none;
-    border-color: #0f766e;
-    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
-  }
-  .submit-btn {
-    display: block;
-    width: 100%;
-    margin-top: 12px;
-    background: #1a73e8;
-    color: #ffffff;
-    border: none;
-    padding: 13px 18px;
-    border-radius: 10px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    box-shadow: 0 4px 12px rgba(26, 115, 232, 0.25);
-    transition: background 0.2s ease, transform 0.1s ease;
-  }
-  .submit-btn:hover {
-    background: #1557b0;
-  }
-  .submit-btn:active {
-    transform: scale(0.99);
-  }
-  .editor-note {
-    font-size: 12px;
-    color: #4b5563;
-    margin-top: 8px;
-    line-height: 1.5;
-    text-align: center;
-  }
-  .section-title {
-    font-size: 15px;
-    font-weight: 700;
-    color: #0f766e;
-    margin: 0 0 12px 0;
+    color: #292524;
   }
   .review-card {
-    background: #f8fafc;
-    border: 1px solid #cbd5e1;
-    border-left: 4px solid #16a34a;
+    background: #fefce8;
+    border: 1px solid #fde047;
+    border-left: 5px solid #eab308;
     border-radius: 12px;
     padding: 16px;
     margin-bottom: 18px;
+    box-shadow: 0 3px 10px rgba(161, 98, 7, 0.08);
   }
   .review-text {
     font-size: 14.5px;
     line-height: 1.65;
-    color: #111827;
+    color: #1c1917;
     margin-bottom: 14px;
     white-space: pre-line;
   }
   .copy-tab {
     display: block;
     width: 100%;
-    background: #16a34a;
-    color: #ffffff;
-    border: none;
+    background: linear-gradient(135deg, #facc15 0%, #eab308 100%);
+    color: #1c1917;
+    border: 1.5px solid #ca8a04;
     padding: 13px 18px;
     border-radius: 10px;
     font-size: 16px;
-    font-weight: bold;
+    font-weight: 800;
     letter-spacing: 0.4px;
     cursor: pointer;
     text-align: center;
-    box-shadow: 0 4px 10px rgba(22, 163, 74, 0.25);
+    box-shadow: 0 4px 10px rgba(202, 138, 4, 0.24);
     transition: background 0.2s ease, transform 0.1s ease;
   }
   .copy-tab:hover {
-    background: #15803d;
+    background: linear-gradient(135deg, #eab308 0%, #ca8a04 100%);
   }
   .copy-tab:active {
     transform: scale(0.99);
   }
   .copy-tab.copied {
-    background: #0d9488;
+    background: #854d0e;
+    color: #fef9c3;
+    border-color: #713f12;
   }
   .google-section {
     text-align: center;
     margin-top: 24px;
     padding-top: 20px;
-    border-top: 1px solid #e5e7eb;
+    border-top: 1.5px solid #fde047;
   }
   .google-btn {
     display: block;
     width: 100%;
-    background: #1a73e8;
+    background: linear-gradient(135deg, #f59e0b 0%, #b45309 100%);
     color: #ffffff;
     text-decoration: none;
     padding: 14px 20px;
     border-radius: 10px;
     font-size: 15.5px;
     font-weight: bold;
-    box-shadow: 0 4px 12px rgba(26, 115, 232, 0.25);
+    border: 1px solid #92400e;
+    box-shadow: 0 4px 14px rgba(180, 83, 9, 0.3);
   }
   .google-btn:hover {
-    background: #1557b0;
+    background: linear-gradient(135deg, #d97706 0%, #92400e 100%);
   }
   .note {
     font-size: 12.5px;
-    color: #6b7280;
+    color: #57534e;
     margin-top: 12px;
     line-height: 1.55;
   }
@@ -176,14 +120,15 @@
     bottom: 20px;
     left: 50%;
     transform: translateX(-50%);
-    background: #111827;
-    color: #ffffff;
+    background: #422006;
+    color: #fef08a;
+    border: 1.5px solid #facc15;
     padding: 11px 18px;
     border-radius: 8px;
     font-size: 13.5px;
     display: none;
     z-index: 999;
-    box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+    box-shadow: 0 4px 14px rgba(0,0,0,0.3);
     width: max-content;
     max-width: 90%;
     text-align: center;
@@ -197,18 +142,6 @@
     <h1>RELISH सोबतच्या तुमच्या अनुभवाबद्दल धन्यवाद! 🙏</h1>
     <p>खालीलपैकी तुम्हाला आवडणारा कोणताही १ रिव्ह्यू <strong>Copy</strong> करा आणि खालील लिंकवर क्लिक करून तिथे <strong>Paste</strong> करा:</p>
   </div>
-
-  <!-- वरचा रिव्ह्यू बॉक्स आणि Submit बटण -->
-  <div class="editor-section">
-    <label class="editor-label" for="reviewBox">तुमचा निवडलेला किंवा स्वतःचा रिव्ह्यू:</label>
-    <textarea id="reviewBox" class="review-textarea" placeholder="खालीलपैकी कोणत्याही रिव्ह्यूवर Copy दाबा किंवा तुमचा अनुभव येथे लिहा/पेस्ट करा..."></textarea>
-    <button type="button" class="submit-btn" onclick="submitToGoogle()">Submit</button>
-    <div class="editor-note">
-      <strong>Submit</strong> दाबल्यावर हा रिव्ह्यू Copy होईल आणि Google Maps उघडेल—तिथे फक्त <strong>Paste</strong> करून <strong>Post</strong> करा.
-    </div>
-  </div>
-
-  <p class="section-title">तयार रिव्ह्यू पर्याय (निवडण्यासाठी Copy दाबा):</p>
 
   <!-- रिव्ह्यू १ -->
   <div class="review-card">
@@ -257,16 +190,14 @@
       Google Maps वर रिव्ह्यू Paste करा
     </a>
     <div class="note">
-      टीप: <strong>Copy</strong> वर क्लिक केल्यानंतर वरील निळ्या बटणावर क्लिक करा. Google Maps उघडल्यावर रिव्ह्यू बॉक्समध्ये Paste करा, स्टार निवडा आणि Post करा.
+      टीप: <strong>Copy</strong> वर क्लिक केल्यानंतर वरील बटणावर क्लिक करा. Google Maps उघडल्यावर रिव्ह्यू बॉक्समध्ये Paste करा, स्टार निवडा आणि Post करा.
     </div>
   </div>
 </div>
 
-<div class="toast" id="toast">रिव्ह्यू कॉपी झाला आहे! आता Google Maps वर Paste करा.</div>
+<div class="toast" id="toast">रिव्ह्यू कॉपी झाला आहे! आता खाली जाऊन Google Maps वर Paste करा.</div>
 
 <script>
-const GOOGLE_REVIEW_URL = "https://g.page/r/CZbgEb3CCOC3EBE/review";
-
 function copyTextToClipboard(text, callback) {
   if (navigator.clipboard && window.isSecureContext) {
     navigator.clipboard.writeText(text).then(() => {
@@ -298,35 +229,16 @@ function fallbackCopy(text, callback) {
 
 function copyReview(elementId, btnElement) {
   const textToCopy = document.getElementById(elementId).innerText.trim();
-  const reviewBox = document.getElementById("reviewBox");
-  if (reviewBox) {
-    reviewBox.value = textToCopy;
-  }
-
   copyTextToClipboard(textToCopy, () => {
     showFeedback(btnElement);
   });
-}
-
-function submitToGoogle() {
-  const reviewBox = document.getElementById("reviewBox");
-  const text = reviewBox.value.trim();
-
-  if (text) {
-    copyTextToClipboard(text, () => {
-      showToast("रिव्ह्यू कॉपी झाला आहे! Google Maps उघडत आहे, तिथे Paste करा.");
-      window.open(GOOGLE_REVIEW_URL, "_blank", "noopener,noreferrer");
-    });
-  } else {
-    window.open(GOOGLE_REVIEW_URL, "_blank", "noopener,noreferrer");
-  }
 }
 
 function showFeedback(btnElement) {
   const originalText = btnElement.innerText;
   btnElement.innerText = "Copied ✓";
   btnElement.classList.add("copied");
-  showToast("रिव्ह्यू कॉपी झाला आहे! आता Submit किंवा Google Maps वर जाऊन Paste करा.");
+  showToast("रिव्ह्यू कॉपी झाला आहे! आता खाली जाऊन Google Maps वर Paste करा.");
 
   setTimeout(() => {
     btnElement.innerText = originalText;
